@@ -17,11 +17,17 @@ Il te faut Windows 10 ou 11, Minecraft: Java Edition et le launcher officiel de 
 - **« Windows a protégé votre ordinateur »** peut s'afficher la première fois, car le fichier n'est pas signé. Prends-le seulement sur cette page.
 - Tu te connectes dans le launcher officiel de Minecraft. Le nôtre ne te demandera jamais ton mot de passe.
 - Le jeu s'installe dans un dossier à part (`%APPDATA%\.theblock`). Tes autres parties ne bougent pas.
-- Un souci ? Ouvre les réglages du launcher, clique sur **Réparer les fichiers**. Si ça ne suffit pas, envoie-nous le **Journal**.
+- Un souci ? Ouvre les réglages du launcher, clique sur **Réparer les fichiers**. Si ça ne suffit pas, envoie-nous le **Journal** par email.
+
+## Nous contacter
+
+Une question sur le launcher ou le serveur : [theblock.serveurminecraft@gmail.com](mailto:theblock.serveurminecraft@gmail.com). C'est l'équipe de The Block qui en est responsable, pas Mojang ni Microsoft.
 
 ## In English
 
 **The Block Launcher** is a free Windows launcher for our community server, The Block (Minecraft: Java Edition, Fabric). It installs the Fabric loader and the mods used on the server, keeps them up to date, then opens the official Minecraft Launcher with a ready-made profile. Players need their own copy of the game. The launcher never asks for a password and does not redistribute the game.
+
+The Block team, not Mojang or Microsoft, is responsible for this launcher and server. Contact: [theblock.serveurminecraft@gmail.com](mailto:theblock.serveurminecraft@gmail.com).
 
 ---
 
