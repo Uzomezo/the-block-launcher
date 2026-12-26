@@ -19,6 +19,10 @@ Il te faut Windows 10 ou 11, Minecraft: Java Edition et le launcher officiel de 
 - Le jeu s'installe dans un dossier à part (`%APPDATA%\.theblock`). Tes autres parties ne bougent pas.
 - Un souci ? Ouvre les réglages du launcher, clique sur **Réparer les fichiers**. Si ça ne suffit pas, envoie-nous le **Journal**.
 
+## In English
+
+**The Block Launcher** is a free Windows launcher for our community server, The Block (Minecraft: Java Edition, Fabric). It installs the Fabric loader and the mods used on the server, keeps them up to date, then opens the official Minecraft Launcher with a ready-made profile. Players need their own copy of the game. The launcher never asks for a password and does not redistribute the game.
+
 ---
 
 Produit non officiel, ni approuvé par Mojang ou Microsoft, ni associé à eux.
