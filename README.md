@@ -1,0 +1,27 @@
+<p align="center"><img src="logo.png" width="260" alt="The Block"></p>
+
+# The Block : le launcher
+
+Le launcher Windows du serveur **The Block**. Il installe tout ce qu'il faut pour jouer, le met à jour et ouvre Minecraft.
+
+## Installer
+
+1. [Télécharge le launcher](https://github.com/Uzomezo/the-block-launcher/releases/latest/download/The-Block-Launcher.exe).
+2. Ouvre-le et clique sur **Installer**.
+3. Le launcher officiel de Minecraft s'ouvre : choisis **The Block** à gauche du gros bouton vert, puis clique sur ce bouton.
+
+Il te faut Windows 10 ou 11, Minecraft: Java Edition et le launcher officiel de Minecraft.
+
+## Bon à savoir
+
+- **« Windows a protégé votre ordinateur »** peut s'afficher la première fois, car le fichier n'est pas signé. Prends-le seulement sur cette page.
+- Tu te connectes dans le launcher officiel de Minecraft. Le nôtre ne te demandera jamais ton mot de passe.
+- Le jeu s'installe dans un dossier à part (`%APPDATA%\.theblock`). Tes autres parties ne bougent pas.
+- Un souci ? Ouvre les réglages du launcher, clique sur **Réparer les fichiers**. Si ça ne suffit pas, envoie-nous le **Journal**.
+
+---
+
+Produit non officiel, ni approuvé par Mojang ou Microsoft, ni associé à eux.
+*NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.*
+
+Les autres mods sont téléchargés directement chez [Modrinth](https://modrinth.com).
