@@ -16,7 +16,8 @@ Il te faut Windows 10 ou 11, Minecraft: Java Edition et le launcher officiel de 
 
 - **« Windows a protégé votre ordinateur »** peut s'afficher la première fois, car le fichier n'est pas signé. Prends-le seulement sur cette page.
 - Tu te connectes dans le launcher officiel de Minecraft. Le nôtre ne te demandera jamais ton mot de passe.
-- Avant chaque partie, le launcher vérifie que chaque fichier est bien celui que nous avons publié. Sinon, il le remplace ou refuse la mise à jour.
+- Avant chaque partie, le launcher vérifie que chaque fichier est bien celui que nous avons publié. Sinon, il le remplace ou refuse la mise à jour. Les mods que tu ajoutes toi-même ne sont pas vérifiés.
+- Tu peux ajouter tes propres mods : réglages du launcher, puis **Mes mods**. Prends-les seulement sur un site connu, comme Modrinth ou CurseForge.
 - Le jeu s'installe dans un dossier à part (`%APPDATA%\.theblock`). Tes autres parties ne bougent pas.
 - Un souci ? Ouvre les réglages du launcher, clique sur **Réparer les fichiers**. Si ça ne suffit pas, envoie-nous le **Journal** par email.
 
